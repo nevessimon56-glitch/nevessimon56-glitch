@@ -4,7 +4,7 @@
 
 Transformo processos manuais em sistemas e automações: de gestão de licitações e ordens de serviço a assistentes de voz com IA.
 
-📍 Sumaré, SP · 💼 Disponível para projetos freelancer · 🌱 1.248 contribuições em 6 meses
+📍 Sumaré, SP · 💼 Disponível para projetos freelancer · 🌱 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-neves-29544a316)
 [![Site do Ar](https://img.shields.io/badge/Site_do_Ar-1F6FEB?logo=googlechrome&logoColor=white)](https://www.sitedoar.com.br/)
