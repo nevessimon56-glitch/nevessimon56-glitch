@@ -69,10 +69,9 @@ Apostila de engenharia de prompts em Markdown.
 ## 📊 Atividade no GitHub
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nevessimon56-glitch&show_icons=true&count_private=true&theme=github_dark&hide_border=true&locale=pt-br" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nevessimon56-glitch&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" />
-<br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nevessimon56-glitch&theme=github-compact&hide_border=true" />
+
+**🌱 1.248 contribuições em 6 meses**, a maior parte em repositórios privados
 </div>
 
 ---
