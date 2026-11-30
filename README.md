@@ -4,7 +4,7 @@
 
 Transformo processos manuais em sistemas e automações: de gestão de licitações e ordens de serviço a assistentes de voz com IA.
 
-📍 Sumaré, SP · 💼 Disponível para projetos freelancer · 🌱 
+📍 Sumaré, SP · 💼 Disponível para projetos freelancer · 🌱 1.248 contribuições em 6 meses
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-neves-29544a316)
 [![Site do Ar](https://img.shields.io/badge/Site_do_Ar-1F6FEB?logo=googlechrome&logoColor=white)](https://www.sitedoar.com.br/)
@@ -72,7 +72,7 @@ Apostila de engenharia de prompts em Markdown.
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=nevessimon56-glitch&show_icons=true&count_private=true&theme=github_dark&hide_border=true&locale=pt-br" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nevessimon56-glitch&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" />
 <br/>
-<img src="https://streak-stats.demolab.com?user=nevessimon56-glitch&theme=github-dark-blue&hide_border=true&locale=pt_BR" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nevessimon56-glitch&theme=github-compact&hide_border=true" />
 </div>
 
 ---
